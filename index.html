@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>jQuery To‑Do List</title>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="card" aria-labelledby="app-title">
+      <header class="card__header">
+        <h1 id="app-title">My To‑Do List</h1>
+        <p class="muted">Add tasks, delete tasks, and mark them completed.</p>
+      </header>
+
+      <div class="controls">
+        <label class="sr-only" for="task-input">Add new task</label>
+        <input id="task-input" type="text" placeholder="Add new task..." autocomplete="off" />
+        <button id="add-btn" type="button">Add</button>
+      </div>
+
+      <ul id="task-list" class="list" aria-live="polite" aria-label="Tasks"></ul>
+
+      <footer class="card__footer">
+        <small class="muted">Tip: Press Enter to add a task.</small>
+      </footer>
+    </section>
+  </main>
+
+  <!-- jQuery (CDN) -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+    integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+    crossorigin="anonymous"></script>
+
+  <script src="script.js"></script>
+</body>
+</html>
